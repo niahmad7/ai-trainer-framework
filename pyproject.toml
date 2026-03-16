@@ -1,0 +1,9 @@
+[project]
+name = "assigmen-1-mini-ai-model-trainer-framework"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11.14"
+dependencies = [
+    "ollama>=0.6.1",
+]
